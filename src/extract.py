@@ -53,4 +53,4 @@ if __name__=="__main__":
         totale += len(righe)
     print(totale)
 
-     
+    
